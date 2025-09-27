@@ -1,0 +1,13 @@
+# Test: Redefinition kills old expressions. 
+# Ensures that when a variable is reassigned, expressions using it are no longer available.
+
+@main {
+  x: int = const 1;
+  y: int = const 4;
+  e1: int = add x y;
+  x: int = const 7;
+  e2: int = add x y;
+  print e2;
+  ret;
+}
+

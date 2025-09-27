@@ -1,0 +1,7 @@
+digraph main {
+  b0;
+}
+Reaching Definitions:
+  b0:
+    IN:  []
+    OUT: [('b0', 0, 'a'), ('b0', 1, 'b'), ('b0', 2, 'e1'), ('b0', 3, 'e2')]

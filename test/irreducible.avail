@@ -1,0 +1,41 @@
+digraph main {
+  b0;
+  entry;
+  A;
+  B;
+  C;
+  D;
+  exit;
+  b0 -> entry;
+  entry -> A;
+  entry -> B;
+  A -> C;
+  B -> D;
+  C -> B;
+  C -> exit;
+  D -> A;
+  D -> exit;
+}
+Available Expressions:
+  Universe: [('lt', ('v0', 'v1'))]
+  b0:
+    IN:  []
+    OUT: []
+  entry:
+    IN:  []
+    OUT: [('lt', ('v0', 'v1'))]
+  A:
+    IN:  [('lt', ('v0', 'v1'))]
+    OUT: [('lt', ('v0', 'v1'))]
+  B:
+    IN:  [('lt', ('v0', 'v1'))]
+    OUT: [('lt', ('v0', 'v1'))]
+  C:
+    IN:  []
+    OUT: [('lt', ('v0', 'v1'))]
+  D:
+    IN:  []
+    OUT: [('lt', ('v0', 'v1'))]
+  exit:
+    IN:  [('lt', ('v0', 'v1'))]
+    OUT: [('lt', ('v0', 'v1'))]

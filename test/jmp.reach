@@ -1,0 +1,17 @@
+digraph main {
+  b0;
+  b1;
+  somewhere;
+  b0 -> somewhere;
+  b1 -> somewhere;
+}
+Reaching Definitions:
+  b0:
+    IN:  []
+    OUT: [('b0', 0, 'v')]
+  b1:
+    IN:  []
+    OUT: [('b1', 0, 'v')]
+  somewhere:
+    IN:  [('b0', 0, 'v'), ('b1', 0, 'v')]
+    OUT: [('b0', 0, 'v'), ('b1', 0, 'v')]

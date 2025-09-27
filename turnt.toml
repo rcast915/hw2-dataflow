@@ -1,0 +1,8 @@
+[envs.reach]
+command = "bril2json < {filename} | python3 work.py --reach"
+output.reach = "-"
+
+[envs.avail]
+command = "bril2json < {filename} | python3 work.py --avail"
+output.avail = "-"
+

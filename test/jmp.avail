@@ -1,0 +1,18 @@
+digraph main {
+  b0;
+  b1;
+  somewhere;
+  b0 -> somewhere;
+  b1 -> somewhere;
+}
+Available Expressions:
+  Universe: []
+  b0:
+    IN:  []
+    OUT: []
+  b1:
+    IN:  []
+    OUT: []
+  somewhere:
+    IN:  []
+    OUT: []

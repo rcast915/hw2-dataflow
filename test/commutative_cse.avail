@@ -1,0 +1,8 @@
+digraph main {
+  b0;
+}
+Available Expressions:
+  Universe: [('add', ('a', 'b'))]
+  b0:
+    IN:  []
+    OUT: []
